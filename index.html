@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Araran Games</title>
+<meta name="description" content="Araran Games — StrongGeo: Globe &amp; Geo Quiz. Learn. Explore. Compete. Find countries, seas and mountains on a 3D globe.">
+<link rel="icon" type="image/png" href="/favicon.png">
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
@@ -23,22 +25,108 @@ nav.langs a.on{background:#f5c451;color:#0b1530;border-color:#f5c451}
 section.lang[hidden]{display:none}
 li{margin:4px 0}
 footer{margin-top:48px;color:#7f8fb0;font-size:13px}
+/* главная студии */
+body.studio{min-height:100vh;background-color:#0b1530;background-image:
+ radial-gradient(1px 1px at 12% 8%,#fff8,transparent 60%),
+ radial-gradient(1px 1px at 78% 14%,#fff6,transparent 60%),
+ radial-gradient(1.5px 1.5px at 42% 22%,#fff7,transparent 60%),
+ radial-gradient(1px 1px at 90% 40%,#fff5,transparent 60%),
+ radial-gradient(1px 1px at 20% 55%,#fff5,transparent 60%),
+ radial-gradient(1.5px 1.5px at 65% 70%,#fff6,transparent 60%),
+ radial-gradient(1px 1px at 8% 86%,#fff5,transparent 60%),
+ radial-gradient(1px 1px at 52% 94%,#fff5,transparent 60%),
+ radial-gradient(120% 60% at 50% 0%,#16285a 0%,#0b1530 60%)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
+.top .brand{font-size:22px;font-weight:800}
+.top nav.langs{margin:0}
+.h{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:#7f8fb0;margin:28px 0 10px}
+.card{max-width:560px;border:1px solid #2b3d6b;border-radius:16px;background:#101e42cc;overflow:hidden}
+.card .banner{display:block;width:100%;height:auto}
+.card .in{padding:16px 18px 18px}
+.card .head{display:flex;gap:14px;align-items:center;margin-top:-46px}
+.card .icon{width:72px;height:72px;flex:none;border-radius:16px;border:3px solid #101e42;
+ background:#101e42;box-shadow:0 2px 10px #0008}
+.card h2{font-size:19px;line-height:1.25;margin:34px 0 0;color:#e6ecf8}
+.card .short{color:#c9d6ee;margin:12px 0 14px}
+.store{display:inline-block;font-size:14px;font-weight:600;padding:8px 16px;border-radius:10px}
+span.store{background:#1d2b55;color:#c9d6ee;border:1px dashed #3a4f86}
+a.store{background:#f5c451;color:#0b1530;text-decoration:none}
+.card .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px}
+.card .links a{text-decoration:none}
+.contact{margin-top:28px;color:#9fb0cf;font-size:14px}
 </style>
 </head>
-<body>
+<body class="studio">
 <main>
-<a class="brand" href="index.html">Araran Games</a>
-<h1>Araran Games</h1>
-<p class="meta">Araran — from the Armenian «արարել», to create: a place where things are made.</p>
-<h2>StrongGeo</h2>
-<p>A geography quiz: flags, capitals, countries and natural wonders on a 3D globe.</p>
-<ul>
-<li><a href="privacy.html">Privacy Policy</a></li>
-<li><a href="delete-account.html">Delete your account</a></li>
-</ul>
-<p>Contact: <a href="mailto:AndranikGames@gmail.com">AndranikGames@gmail.com</a></p>
+<div class="top"><a class="brand" href="/">Araran Games</a><nav class="langs"><a href="#en">EN</a><a href="#ru">RU</a><a href="#hy">HY</a></nav></div>
+<section class="lang" id="en" lang="en">
+<p class="h">Games</p>
+<article class="card">
+<img class="banner" src="/stronggeo/banner.jpg" width="1024" height="500" alt="StrongGeo">
+<div class="in">
+<div class="head"><img class="icon" src="/stronggeo/icon.png" width="72" height="72" alt="">
+<h2>StrongGeo: Globe &amp; Geo Quiz</h2></div>
+<p class="short">Learn. Explore. Compete. Find countries, seas and mountains on a 3D globe.</p>
+<span class="store">Coming soon to Google Play</span>
+<div class="links"><a href="/stronggeo/privacy.html#en">Privacy Policy</a>
+<a href="/stronggeo/delete-account.html#en">Delete your account</a></div>
+</div>
+</article>
+<p class="contact">Contact: <a href="mailto:AndranikGames@gmail.com">AndranikGames@gmail.com</a></p>
+</section>
+<section class="lang" id="ru" lang="ru">
+<p class="h">Игры</p>
+<article class="card">
+<img class="banner" src="/stronggeo/banner.jpg" width="1024" height="500" alt="StrongGeo">
+<div class="in">
+<div class="head"><img class="icon" src="/stronggeo/icon.png" width="72" height="72" alt="">
+<h2>StrongGeo: глобус и викторина</h2></div>
+<p class="short">Изучайте. Исследуйте. Соревнуйтесь. Ищите страны, моря и горы на 3D-глобусе.</p>
+<span class="store">Скоро в Google Play</span>
+<div class="links"><a href="/stronggeo/privacy.html#ru">Политика конфиденциальности</a>
+<a href="/stronggeo/delete-account.html#ru">Удаление аккаунта</a></div>
+</div>
+</article>
+<p class="contact">Связаться: <a href="mailto:AndranikGames@gmail.com">AndranikGames@gmail.com</a></p>
+</section>
+<section class="lang" id="hy" lang="hy">
+<p class="h">Խաղեր</p>
+<article class="card">
+<img class="banner" src="/stronggeo/banner.jpg" width="1024" height="500" alt="StrongGeo">
+<div class="in">
+<div class="head"><img class="icon" src="/stronggeo/icon.png" width="72" height="72" alt="">
+<h2>StrongGeo: Գլոբուս և թեստ</h2></div>
+<p class="short">Սովորեք։ Բացահայտեք։ Մրցեք։ Գտեք երկրներ, ծովեր և լեռներ եռաչափ գլոբուսի վրա։</p>
+<span class="store">Շուտով Google Play-ում</span>
+<div class="links"><a href="/stronggeo/privacy.html#hy">Գաղտնիության քաղաքականություն</a>
+<a href="/stronggeo/delete-account.html#hy">Հաշվի ջնջում</a></div>
+</div>
+</article>
+<p class="contact">Կապ: <a href="mailto:AndranikGames@gmail.com">AndranikGames@gmail.com</a></p>
+</section>
 <footer>© 2026 Araran Games</footer>
 </main>
+
+<script>
+(function(){
+ var secs=[].slice.call(document.querySelectorAll('section.lang'));
+ var ids=secs.map(function(s){return s.id});
+ function pick(){
+  var h=location.hash.slice(1);
+  if(ids.indexOf(h)>=0)return h;
+  var n=(navigator.language||'en').slice(0,2).toLowerCase();
+  return ids.indexOf(n)>=0?n:'en';
+ }
+ function show(){
+  var c=pick();
+  secs.forEach(function(s){s.hidden=s.id!==c});
+  [].forEach.call(document.querySelectorAll('nav.langs a'),function(a){
+   a.classList.toggle('on',a.getAttribute('href')==='#'+c)});
+  document.documentElement.lang=c;
+ }
+ window.addEventListener('hashchange',show);show();
+})();
+</script>
 
 </body>
 </html>
